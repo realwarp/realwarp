@@ -1,6 +1,6 @@
 <!-- WARP / profile README -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/realwarp/realwarp/main/assets/warp-banner-bridge.svg" alt="WARP — A to B, but differently." width="100%" />
+  <img src="https://raw.githubusercontent.com/realwarp/realwarp/main/assets/warp-banner-bridge-v2.svg" alt="WARP — A to B, but differently." width="100%" />
 </p>
 
 <p align="center">
