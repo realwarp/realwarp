@@ -1,6 +1,6 @@
 <!-- WARP / profile README -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/realwarp/realwarp/main/assets/warp-banner.svg" alt="WARP — A to B, but differently." width="100%" />
+  <img src="https://raw.githubusercontent.com/realwarp/realwarp/main/assets/warp-banner-wormhole.svg" alt="WARP — A to B, but differently." width="100%" />
 </p>
 
 <p align="center">
@@ -62,23 +62,9 @@ LLMs · RAG · AI agents · Ollama · local-first architecture · networking · 
 
 I'm still learning, and I prefer being honest about that. The tools change; the habit of understanding what I'm building stays.
 
-### GitHub, in motion
+### More work
 
-<p align="center">
-  <a href="https://github.com/realwarp?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-Public%20repositories-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories" />
-  </a>
-  <a href="https://github.com/realwarp/WEAVE">
-    <img src="https://img.shields.io/github/stars/realwarp/WEAVE?style=for-the-badge&label=WEAVE%20stars&color=c56b4e" alt="WEAVE stars" />
-  </a>
-  <a href="https://github.com/realwarp/FLUX">
-    <img src="https://img.shields.io/github/stars/realwarp/FLUX?style=for-the-badge&label=FLUX%20stars&color=c56b4e" alt="FLUX stars" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>More projects, experiments, and progress live in the repositories.</sub>
-</p>
+See the [public repositories](https://github.com/realwarp?tab=repositories) for more projects, experiments, and progress.
 
 ### Lately
 
