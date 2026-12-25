@@ -65,12 +65,19 @@ I'm still learning, and I prefer being honest about that. The tools change; the 
 ### GitHub, in motion
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=realwarp&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F3F0E8&title_color=242424&text_color=514D45&icon_color=C56B4E&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=realwarp&layout=compact&langs_count=6&hide_border=true&bg_color=F3F0E8&title_color=242424&text_color=514D45" alt="Most used programming languages" />
+  <a href="https://github.com/realwarp?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Public%20repositories-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories" />
+  </a>
+  <a href="https://github.com/realwarp/WEAVE">
+    <img src="https://img.shields.io/github/stars/realwarp/WEAVE?style=for-the-badge&label=WEAVE%20stars&color=c56b4e" alt="WEAVE stars" />
+  </a>
+  <a href="https://github.com/realwarp/FLUX">
+    <img src="https://img.shields.io/github/stars/realwarp/FLUX?style=for-the-badge&label=FLUX%20stars&color=c56b4e" alt="FLUX stars" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=realwarp&bg_color=F3F0E8&color=242424&line=C56B4E&point=242424&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+  <sub>More projects, experiments, and progress live in the repositories.</sub>
 </p>
 
 ### Lately
