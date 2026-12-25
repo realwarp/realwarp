@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">WARP — A to B, but differently.</title>
+  <desc id="desc">An editorial cream banner. A travels through a glowing, curved spacetime wormhole and emerges as B.</desc>
+  <defs>
+    <pattern id="paper-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d8d1c5" stroke-width="1" opacity=".55"/>
+    </pattern>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ed"/>
+      <stop offset="1" stop-color="#eee9df"/>
+    </linearGradient>
+    <radialGradient id="throat" cx="50%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#282724"/>
+      <stop offset=".38" stop-color="#34312d"/>
+      <stop offset=".62" stop-color="#c56b4e"/>
+      <stop offset=".78" stop-color="#e7a17d"/>
+      <stop offset="1" stop-color="#f4e8d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c56b4e" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#c56b4e"/>
+      <stop offset="1" stop-color="#c56b4e" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="small-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <clipPath id="portal-clip">
+      <ellipse cx="925" cy="188" rx="116" ry="92"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#paper)"/>
+  <rect width="1200" height="340" fill="url(#paper-grid)"/>
+  <rect x="24" y="24" width="1152" height="292" rx="3" fill="none" stroke="#bdb5a7" stroke-width="1.2"/>
+
+  <text x="58" y="66" fill="#6b665d" font-family="monospace" font-size="15" letter-spacing="2.5">REALWARP  /  PERSONAL BUILD LOG</text>
+  <text x="1142" y="66" text-anchor="end" fill="#6b665d" font-family="monospace" font-size="13" letter-spacing="1.5">IDEAS → SOFTWARE</text>
+  <path d="M58 88H1142" stroke="#c9c1b4" stroke-width="1"/>
+
+  <text x="54" y="226" fill="#20211f" font-family="Georgia, 'Times New Roman', serif" font-size="142" font-weight="700" letter-spacing="-9">WARP</text>
+  <text x="64" y="270" fill="#514d45" font-family="monospace" font-size="14" letter-spacing="2">ASHWIN  /  COMPUTER ENGINEERING  /  INDIA</text>
+  <path d="M64 288H570" stroke="#c56b4e" stroke-width="3"/>
+
+  <g>
+    <text x="680" y="112" fill="#6b665d" font-family="monospace" font-size="12" letter-spacing="2">A DIFFERENT WAY THROUGH</text>
+
+    <!-- Subtle warped coordinate lines behind the throat -->
+    <g fill="none" stroke="#b9afa0" stroke-width="1" opacity=".55">
+      <path d="M680 142 C770 142 790 112 850 112 C890 112 900 132 925 132 C950 132 960 112 1000 112 C1060 112 1080 142 1140 142"/>
+      <path d="M680 234 C770 234 790 264 850 264 C890 264 900 244 925 244 C950 244 960 264 1000 264 C1060 264 1080 234 1140 234"/>
+      <path d="M700 160 C790 160 820 140 870 140 C900 140 910 150 925 150 C940 150 950 140 980 140 C1030 140 1060 160 1120 160"/>
+      <path d="M700 216 C790 216 820 236 870 236 C900 236 910 226 925 226 C940 226 950 236 980 236 C1030 236 1060 216 1120 216"/>
+    </g>
+
+    <!-- A-side trajectory -->
+    <path d="M725 188 C780 188 805 188 838 188 C868 188 883 176 903 166" fill="none" stroke="#c56b4e" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M890 162 L906 164 L899 178" fill="none" stroke="#c56b4e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Wormhole glow and event horizon -->
+    <ellipse cx="925" cy="188" rx="124" ry="100" fill="#c56b4e" opacity=".22" filter="url(#soft-glow)"/>
+    <ellipse cx="925" cy="188" rx="116" ry="92" fill="url(#throat)" stroke="#c56b4e" stroke-width="2.5"/>
+    <ellipse cx="925" cy="188" rx="96" ry="74" fill="none" stroke="#f6d6bd" stroke-width="2" opacity=".9"/>
+    <ellipse cx="925" cy="188" rx="72" ry="54" fill="none" stroke="#d98a68" stroke-width="1.5" opacity=".85"/>
+    <ellipse cx="925" cy="188" rx="45" ry="33" fill="none" stroke="#f0b18f" stroke-width="1.2" opacity=".8"/>
+
+    <!-- Curved spacetime grid converging through the tunnel -->
+    <g clip-path="url(#portal-clip)" fill="none" stroke="#f2d7c4" stroke-width="1" opacity=".5">
+      <path d="M800 130 Q925 188 1050 130"/>
+      <path d="M800 150 Q925 188 1050 150"/>
+      <path d="M800 170 Q925 188 1050 170"/>
+      <path d="M800 206 Q925 188 1050 206"/>
+      <path d="M800 226 Q925 188 1050 226"/>
+      <path d="M800 246 Q925 188 1050 246"/>
+      <path d="M840 90 Q925 188 840 286"/>
+      <path d="M875 90 Q925 188 875 286"/>
+      <path d="M975 90 Q925 188 975 286"/>
+      <path d="M1010 90 Q925 188 1010 286"/>
+    </g>
+
+    <!-- Light passing through and emerging -->
+    <path d="M924 188 C966 188 984 188 1016 188 C1050 188 1070 188 1100 188" fill="none" stroke="#f1b08d" stroke-width="11" opacity=".55" filter="url(#small-glow)"/>
+    <path d="M924 188 C966 188 984 188 1016 188 C1050 188 1070 188 1100 188" fill="none" stroke="url(#beam)" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M1087 178 L1102 188 L1087 198" fill="none" stroke="#c56b4e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Endpoints -->
+    <circle cx="710" cy="188" r="19" fill="#20211f"/>
+    <text x="710" y="194" fill="#f8f5ed" text-anchor="middle" font-family="monospace" font-size="15">A</text>
+    <circle cx="1120" cy="188" r="19" fill="#c56b4e"/>
+    <text x="1120" y="194" fill="#fffaf1" text-anchor="middle" font-family="monospace" font-size="15">B</text>
+
+    <!-- Small stars / particles -->
+    <g fill="#c56b4e">
+      <circle cx="782" cy="166" r="2.2"/><circle cx="800" cy="207" r="1.6"/>
+      <circle cx="1060" cy="154" r="2"/><circle cx="1075" cy="218" r="1.6"/>
+      <circle cx="1005" cy="120" r="1.5"/><circle cx="846" cy="254" r="1.5"/>
+    </g>
+
+    <text x="925" y="294" fill="#20211f" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic">A → B, but differently.</text>
+  </g>
+</svg>
