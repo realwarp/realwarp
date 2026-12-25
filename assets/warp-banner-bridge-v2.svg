@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">WARP — A to B, but differently.</title>
+<desc id="desc">A and B are vertically separated by a wormhole. The upper spacetime sheet dips into a narrow, visible tunnel and opens into a lower sheet.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f5ed"/><stop offset="1" stop-color="#eee9df"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8d1c5" stroke-width="1" opacity=".52"/></pattern>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1200" height="340" fill="url(#paper)"/><rect width="1200" height="340" fill="url(#grid)"/>
+<rect x="24" y="24" width="1152" height="292" rx="3" fill="none" stroke="#bdb5a7" stroke-width="1.2"/>
+<text x="58" y="66" fill="#6b665d" font-family="monospace" font-size="15" letter-spacing="2.5">REALWARP  /  PERSONAL BUILD LOG</text>
+<text x="1142" y="66" text-anchor="end" fill="#6b665d" font-family="monospace" font-size="13" letter-spacing="1.5">IDEAS → SOFTWARE</text>
+<path d="M58 88H1142" stroke="#c9c1b4"/>
+<text x="54" y="226" fill="#20211f" font-family="Georgia, 'Times New Roman', serif" font-size="142" font-weight="700" letter-spacing="-9">WARP</text>
+<text x="64" y="270" fill="#514d45" font-family="monospace" font-size="14" letter-spacing="2">ASHWIN  /  COMPUTER ENGINEERING  /  INDIA</text>
+<path d="M64 288H570" stroke="#c56b4e" stroke-width="3"/>
+<text x="64" y="311" fill="#514d45" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">A</text>
+<path d="M80 305.5H100 M94 300.5L100 305.5L94 310.5" fill="none" stroke="#c56b4e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="311" fill="#514d45" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">B, but differently.</text>
+
+<g>
+  <text x="700" y="112" fill="#6b665d" font-family="monospace" font-size="12" letter-spacing="2">A SHORTER WAY THROUGH</text>
+
+  <!-- The two spacetime sheets curve toward separate mouths of one vertical tunnel. -->
+  <g fill="none" stroke="#a99f91" stroke-width="1.15" opacity=".86">
+    <!-- Upper sheet, left and right of the entrance -->
+    <path d="M680 145 C790 145 849 148 884 173 C898 183 906 192 910 199"/>
+    <path d="M680 155 C790 155 852 157 888 180 C900 189 908 195 910 199"/>
+    <path d="M680 165 C790 165 855 166 892 187 C903 194 909 198 910 199"/>
+    <path d="M680 175 C790 175 860 175 897 192 C904 196 909 199 910 199"/>
+    <path d="M1160 145 C1050 145 991 148 956 173 C942 183 934 192 930 199"/>
+    <path d="M1160 155 C1050 155 988 157 952 180 C940 189 932 195 930 199"/>
+    <path d="M1160 165 C1050 165 985 166 948 187 C937 194 931 198 930 199"/>
+    <path d="M1160 175 C1050 175 980 175 943 192 C936 196 931 199 930 199"/>
+
+    <!-- Lower sheet, opening outward from the exit -->
+    <path d="M680 295 C790 295 849 292 884 267 C898 257 906 248 910 243"/>
+    <path d="M680 285 C790 285 852 283 888 260 C900 251 908 245 910 243"/>
+    <path d="M680 275 C790 275 855 274 892 253 C903 246 909 244 910 243"/>
+    <path d="M680 265 C790 265 860 265 897 248 C904 246 909 243 910 243"/>
+    <path d="M1160 295 C1050 295 991 292 956 267 C942 257 934 248 930 243"/>
+    <path d="M1160 285 C1050 285 988 283 952 260 C940 251 932 245 930 243"/>
+    <path d="M1160 275 C1050 275 985 274 948 253 C937 246 931 244 930 243"/>
+    <path d="M1160 265 C1050 265 980 265 943 248 C936 246 931 243 930 243"/>
+
+    <!-- Meridian lines bend inward, pass the throat, and spread into the lower region -->
+    <path d="M735 126 C792 151 854 171 893 194 C900 199 902 202 902 207 L902 235 C902 241 900 244 893 249 C854 272 792 296 735 314"/>
+    <path d="M790 126 C838 153 879 176 901 195 C906 200 906 203 906 208 L906 234 C906 239 906 242 901 247 C879 266 838 287 790 314"/>
+    <path d="M850 126 C881 158 899 181 912 196 C915 200 915 203 915 208 L915 234 C915 239 915 242 912 246 C899 261 881 282 850 314"/>
+    <path d="M990 126 C959 158 941 181 928 196 C925 200 925 203 925 208 L925 234 C925 239 925 242 928 246 C941 261 959 282 990 314"/>
+    <path d="M1050 126 C1002 153 961 176 939 195 C934 200 934 203 934 208 L934 234 C934 239 934 242 939 247 C961 266 1002 287 1050 314"/>
+    <path d="M1105 126 C1048 151 986 171 947 194 C940 199 938 202 938 207 L938 235 C938 241 940 244 947 249 C986 272 1048 296 1105 314"/>
+  </g>
+
+  <!-- Restrained shading gives the curved sheets depth. -->
+  <path d="M700 145 C790 145 850 151 884 177 C899 189 906 197 910 201 C875 181 829 165 780 160 C750 157 722 157 700 158Z" fill="#c56b4e" opacity=".12"/>
+  <path d="M1140 145 C1050 145 990 151 956 177 C941 189 934 197 930 201 C965 181 1011 165 1060 160 C1090 157 1118 157 1140 158Z" fill="#c56b4e" opacity=".12"/>
+  <path d="M700 295 C790 295 850 289 884 263 C899 251 906 245 910 241 C875 259 829 275 780 280 C750 283 722 283 700 282Z" fill="#c56b4e" opacity=".12"/>
+  <path d="M1140 295 C1050 295 990 289 956 263 C941 251 934 245 930 241 C965 259 1011 275 1060 280 C1090 283 1118 283 1140 282Z" fill="#c56b4e" opacity=".12"/>
+
+  <!-- A subtle halo separates the throat from the surrounding spacetime grid. -->
+  <ellipse cx="920" cy="221" rx="34" ry="54" fill="#c56b4e" opacity=".13" filter="url(#glow)"/>
+
+  <!-- The actual passage: a vertical neck with a visible length between its two mouths. -->
+  <path d="M894 195 C903 199 908 204 910 211 L910 232 C908 239 903 244 894 248 C908 258 932 258 946 248 C937 244 932 239 930 232 L930 211 C932 204 937 199 946 195 C932 185 908 185 894 195Z"
+        fill="#292724" stroke="#c56b4e" stroke-width="1.5"/>
+  <path d="M920 204 L920 239" stroke="#e8a888" stroke-width="2.2" opacity=".9"/>
+  <path d="M912 207 L912 236 M928 207 L928 236" stroke="#f0c4ad" stroke-width=".8" opacity=".5"/>
+  <ellipse cx="920" cy="199" rx="27" ry="8" fill="#c56b4e" opacity=".9"/>
+  <ellipse cx="920" cy="199" rx="18" ry="4.5" fill="#292724"/>
+  <ellipse cx="920" cy="243" rx="27" ry="8" fill="#c56b4e" opacity=".9"/>
+  <ellipse cx="920" cy="243" rx="18" ry="4.5" fill="#292724"/>
+
+  <!-- Endpoints are vertically aligned on opposite sheets. -->
+  <circle cx="920" cy="126" r="15" fill="#20211f"/>
+  <text x="920" y="131" fill="#f8f5ed" text-anchor="middle" font-family="monospace" font-size="13">A</text>
+  <circle cx="920" cy="299" r="15" fill="#c56b4e"/>
+  <text x="920" y="304" fill="#fffaf1" text-anchor="middle" font-family="monospace" font-size="13">B</text>
+  <path d="M920 143V187 M920 255V282" stroke="#c56b4e" stroke-width="1.3" stroke-dasharray="3 5" opacity=".65"/>
+  <text x="947" y="130" fill="#6b665d" font-family="monospace" font-size="10" letter-spacing="1">REGION A</text>
+  <text x="947" y="303" fill="#6b665d" font-family="monospace" font-size="10" letter-spacing="1">REGION B</text>
+</g>
+</svg>
