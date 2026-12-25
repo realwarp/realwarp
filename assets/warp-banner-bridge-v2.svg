@@ -16,7 +16,7 @@
 <path d="M64 282H570" stroke="#c56b4e" stroke-width="3"/>
 <text x="64" y="305" fill="#514d45" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">A</text>
 <path d="M80 299.5H100 M94 294.5L100 299.5L94 304.5" fill="none" stroke="#c56b4e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="110" y="311" fill="#514d45" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">B, but differently.</text>
+<text x="110" y="305" fill="#514d45" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">B, but differently.</text>
 
 <g>
   <text x="700" y="112" fill="#6b665d" font-family="monospace" font-size="12" letter-spacing="2">A SHORTER WAY THROUGH</text>
