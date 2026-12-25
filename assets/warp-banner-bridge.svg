@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">WARP — A to B, but differently.</title>
+  <desc id="desc">A conceptual Einstein–Rosen bridge. Point A sits above point B while the spacetime grid bends into a narrow tunnel connecting the two regions.</desc>
+  <defs>
+    <pattern id="paper-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d8d1c5" stroke-width="1" opacity=".55"/>
+    </pattern>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ed"/><stop offset="1" stop-color="#eee9df"/>
+    </linearGradient>
+    <linearGradient id="bridge-wall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a95840" stop-opacity=".18"/><stop offset=".48" stop-color="#c56b4e" stop-opacity=".72"/><stop offset="1" stop-color="#a95840" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="tunnel-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34312d"/><stop offset=".5" stop-color="#20211f"/><stop offset="1" stop-color="#34312d"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+    <clipPath id="bridge-clip">
+      <path d="M795 145 C842 167 884 192 895 218 C884 244 842 268 795 286 C868 303 972 303 1045 286 C998 268 956 244 945 218 C956 192 998 167 1045 145 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="340" fill="url(#paper)"/>
+  <rect width="1200" height="340" fill="url(#paper-grid)"/>
+  <rect x="24" y="24" width="1152" height="292" rx="3" fill="none" stroke="#bdb5a7" stroke-width="1.2"/>
+  <text x="58" y="66" fill="#6b665d" font-family="monospace" font-size="15" letter-spacing="2.5">REALWARP  /  PERSONAL BUILD LOG</text>
+  <text x="1142" y="66" text-anchor="end" fill="#6b665d" font-family="monospace" font-size="13" letter-spacing="1.5">IDEAS → SOFTWARE</text>
+  <path d="M58 88H1142" stroke="#c9c1b4" stroke-width="1"/>
+  <text x="54" y="226" fill="#20211f" font-family="Georgia, 'Times New Roman', serif" font-size="142" font-weight="700" letter-spacing="-9">WARP</text>
+  <text x="64" y="270" fill="#514d45" font-family="monospace" font-size="14" letter-spacing="2">ASHWIN  /  COMPUTER ENGINEERING  /  INDIA</text>
+  <path d="M64 288H570" stroke="#c56b4e" stroke-width="3"/>
+
+  <g>
+    <text x="675" y="112" fill="#6b665d" font-family="monospace" font-size="12" letter-spacing="2">EINSTEIN–ROSEN BRIDGE</text>
+
+    <!-- Upper spacetime sheet bending toward the mouth -->
+    <g fill="none" stroke="#aaa092" stroke-width="1.1" opacity=".82">
+      <path d="M675 132 C760 132 772 139 795 145 C842 167 884 192 895 218"/>
+      <path d="M675 147 C760 147 778 148 805 155 C850 174 882 197 895 218"/>
+      <path d="M675 162 C760 162 788 159 819 166 C857 183 883 202 895 218"/>
+      <path d="M675 177 C765 177 810 173 838 180 C870 194 888 208 895 218"/>
+      <path d="M715 122 C738 145 750 163 753 184"/><path d="M770 122 C785 148 800 171 818 192"/>
+      <path d="M1095 122 C1072 145 1060 163 1057 184"/><path d="M1040 122 C1025 148 1010 171 992 192"/>
+    </g>
+
+    <!-- Lower spacetime sheet bending upward into the opposite mouth -->
+    <g fill="none" stroke="#aaa092" stroke-width="1.1" opacity=".82">
+      <path d="M675 300 C760 300 772 293 795 286 C842 268 884 244 895 218"/>
+      <path d="M675 285 C760 285 778 284 805 276 C850 262 882 239 895 218"/>
+      <path d="M675 270 C760 270 788 273 819 265 C857 253 883 234 895 218"/>
+      <path d="M675 255 C765 255 810 259 838 251 C870 242 888 228 895 218"/>
+      <path d="M715 310 C738 287 750 269 753 248"/><path d="M770 310 C785 284 800 261 818 240"/>
+      <path d="M1095 310 C1072 287 1060 269 1057 248"/><path d="M1040 310 C1025 284 1010 261 992 240"/>
+    </g>
+
+    <circle cx="725" cy="133" r="17" fill="#20211f"/>
+    <text x="725" y="139" fill="#f8f5ed" text-anchor="middle" font-family="monospace" font-size="14">A</text>
+    <text x="750" y="137" fill="#6b665d" font-family="monospace" font-size="10" letter-spacing="1.2">REGION A</text>
+    <circle cx="1085" cy="299" r="17" fill="#c56b4e"/>
+    <text x="1085" y="305" fill="#fffaf1" text-anchor="middle" font-family="monospace" font-size="14">B</text>
+    <text x="1058" y="330" text-anchor="end" fill="#6b665d" font-family="monospace" font-size="10" letter-spacing="1.2">REGION B</text>
+
+    <!-- Two warped mouths narrowing to a central throat -->
+    <path d="M795 145 C842 167 884 192 895 218 C884 244 842 268 795 286 C868 303 972 303 1045 286 C998 268 956 244 945 218 C956 192 998 167 1045 145 C972 128 868 128 795 145 Z"
+      fill="#c56b4e" opacity=".14" filter="url(#soft-glow)"/>
+    <path d="M795 145 C842 167 884 192 895 218 C884 244 842 268 795 286 C868 303 972 303 1045 286 C998 268 956 244 945 218 C956 192 998 167 1045 145 C972 128 868 128 795 145 Z"
+      fill="url(#bridge-wall)" stroke="#c56b4e" stroke-width="1.7"/>
+    <path d="M829 160 C866 180 905 198 911 218 C905 238 866 255 829 271 C883 282 957 282 1011 271 C974 255 935 238 929 218 C935 198 974 180 1011 160 C957 146 883 146 829 160 Z"
+      fill="url(#tunnel-dark)" opacity=".94" stroke="#e6a083" stroke-width="1.2"/>
+
+    <!-- Curved grid lines wrap around the tunnel -->
+    <g clip-path="url(#bridge-clip)" fill="none" stroke="#f1d8c8" stroke-width="1" opacity=".7">
+      <path d="M785 150 C850 176 884 198 902 218 C884 238 850 260 785 282"/>
+      <path d="M815 143 C869 171 899 195 915 218 C899 241 869 265 815 293"/>
+      <path d="M850 137 C890 168 912 194 920 218 C912 242 890 268 850 299"/>
+      <path d="M885 133 C910 166 925 194 920 218 C925 242 910 270 885 303"/>
+      <path d="M955 133 C930 166 915 194 920 218 C915 242 930 270 955 303"/>
+      <path d="M990 137 C950 168 928 194 920 218 C928 242 950 268 990 299"/>
+      <path d="M1025 143 C971 171 941 195 925 218 C941 241 971 265 1025 293"/>
+      <path d="M1055 150 C990 176 956 198 938 218 C956 238 990 260 1055 282"/>
+      <path d="M805 166 C858 187 891 205 911 218 C891 231 858 249 805 270"/>
+      <path d="M1035 166 C982 187 949 205 929 218 C949 231 982 249 1035 270"/>
+    </g>
+    <ellipse cx="920" cy="218" rx="27" ry="8" fill="#c56b4e" opacity=".75"/>
+    <ellipse cx="920" cy="218" rx="13" ry="3.5" fill="#f8d5bd" opacity=".9"/>
+    <path d="M895 218 C904 214 936 214 945 218" fill="none" stroke="#f5c4a8" stroke-width="2"/>
+    <path d="M895 218 C904 222 936 222 945 218" fill="none" stroke="#9f503b" stroke-width="2"/>
+    <text x="920" y="326" text-anchor="middle" fill="#514d45" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic">A → B, but differently.</text>
+  </g>
+</svg>
