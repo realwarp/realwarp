@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">WARP — A to B, but differently.</title>
+  <desc id="desc">An editorial cream and ink banner with the WARP wordmark and a route diagram that takes a different path from A to B.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#dcd6ca" stroke-width="1" opacity=".55"/>
+    </pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f4ec"/>
+      <stop offset="1" stop-color="#eee9de"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" fill="url(#wash)"/>
+  <rect width="1200" height="340" fill="url(#grid)" opacity=".8"/>
+  <rect x="24" y="24" width="1152" height="292" rx="3" fill="none" stroke="#bdb5a7" stroke-width="1.2"/>
+  <text x="58" y="66" fill="#6b665d" font-family="monospace" font-size="15" letter-spacing="2.5">REALWARP  /  PERSONAL BUILD LOG</text>
+  <text x="1142" y="66" text-anchor="end" fill="#6b665d" font-family="monospace" font-size="13" letter-spacing="1.5">IDEAS → SOFTWARE</text>
+  <path d="M58 88H1142" stroke="#c9c1b4" stroke-width="1"/>
+  <text x="54" y="226" fill="#20211f" font-family="Georgia, 'Times New Roman', serif" font-size="142" font-weight="700" letter-spacing="-9">WARP</text>
+  <text x="64" y="270" fill="#514d45" font-family="monospace" font-size="14" letter-spacing="2">ASHWIN  /  COMPUTER ENGINEERING  /  INDIA</text>
+  <path d="M64 288H570" stroke="#c56b4e" stroke-width="3"/>
+  <g transform="translate(720 118)">
+    <text x="0" y="16" fill="#6b665d" font-family="monospace" font-size="13" letter-spacing="2">A DIFFERENT ROUTE</text>
+    <circle cx="42" cy="108" r="22" fill="#20211f"/>
+    <text x="42" y="114" fill="#f7f4ec" text-anchor="middle" font-family="monospace" font-size="16">A</text>
+    <circle cx="398" cy="108" r="22" fill="#c56b4e"/>
+    <text x="398" y="114" fill="#fffaf1" text-anchor="middle" font-family="monospace" font-size="16">B</text>
+    <path d="M66 108H134Q160 108 160 82V66Q160 42 184 42H284Q308 42 308 66V84Q308 108 332 108H374" fill="none" stroke="#c56b4e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M364 98L376 108L364 118" fill="none" stroke="#c56b4e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="234" cy="42" r="5" fill="#20211f"/>
+    <text x="220" y="158" fill="#20211f" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-style="italic">A → B, but differently.</text>
+    <text x="220" y="190" fill="#6b665d" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="1.5">BUILD  /  BREAK  /  REBUILD</text>
+  </g>
+</svg>
