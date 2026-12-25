@@ -55,9 +55,9 @@
     <circle cx="725" cy="133" r="17" fill="#20211f"/>
     <text x="725" y="139" fill="#f8f5ed" text-anchor="middle" font-family="monospace" font-size="14">A</text>
     <text x="750" y="137" fill="#6b665d" font-family="monospace" font-size="10" letter-spacing="1.2">REGION A</text>
-    <circle cx="1085" cy="299" r="17" fill="#c56b4e"/>
-    <text x="1085" y="305" fill="#fffaf1" text-anchor="middle" font-family="monospace" font-size="14">B</text>
-    <text x="1058" y="330" text-anchor="end" fill="#6b665d" font-family="monospace" font-size="10" letter-spacing="1.2">REGION B</text>
+    <circle cx="725" cy="299" r="17" fill="#c56b4e"/>
+    <text x="725" y="305" fill="#fffaf1" text-anchor="middle" font-family="monospace" font-size="14">B</text>
+    <text x="750" y="303" fill="#6b665d" font-family="monospace" font-size="10" letter-spacing="1.2">REGION B</text>
 
     <!-- Two warped mouths narrowing to a central throat -->
     <path d="M795 145 C842 167 884 192 895 218 C884 244 842 268 795 286 C868 303 972 303 1045 286 C998 268 956 244 945 218 C956 192 998 167 1045 145 C972 128 868 128 795 145 Z"
